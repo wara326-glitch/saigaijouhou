@@ -1,19 +1,21 @@
 {
-  "updated": "2026-12-12T13:25:59.855464+09:00",
+  "updated": "2026-12-13T03:51:23+09:00",
   "prefectures": {
     "北海道": {
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "着雪注意報・濃霧注意報",
+      "detail": "大雪注意報・風雪注意報・濃霧注意報・なだれ注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "着雪注意報",
-            "濃霧注意報"
+            "大雪注意報",
+            "風雪注意報",
+            "濃霧注意報",
+            "なだれ注意報"
           ],
-          "area_count": 59,
+          "area_count": 22,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -23,17 +25,15 @@
       }
     },
     "青森県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "濃霧注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "濃霧注意報"
-          ],
-          "area_count": 50,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -43,17 +43,15 @@
       }
     },
     "岩手県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "濃霧注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "濃霧注意報"
-          ],
-          "area_count": 47,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -83,17 +81,15 @@
       }
     },
     "秋田県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "濃霧注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "濃霧注意報"
-          ],
-          "area_count": 34,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -124,15 +120,18 @@
     },
     "福島県": {
       "level": 0,
-      "label": "取得不能",
-      "dominant": "取得不能",
-      "detail": "福島県の最新VPWS50集約通報を確認できません: ",
-      "data_error": true,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": null,
+          "level": 0,
           "items": [],
-          "error": "福島県の最新VPWS50集約通報を確認できません: "
+          "municipality_count": 0
+        },
+        "避難情報": {
+          "level": null,
+          "detail": "自動取得未接続"
         }
       }
     },
@@ -140,15 +139,14 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "強風注意報・波浪注意報",
+      "detail": "波浪注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "強風注意報",
             "波浪注意報"
           ],
-          "area_count": 26,
+          "area_count": 9,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -168,7 +166,7 @@
           "items": [
             "濃霧注意報"
           ],
-          "area_count": 19,
+          "area_count": 37,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -217,15 +215,14 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "強風注意報・波浪注意報",
+      "detail": "波浪注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "強風注意報",
             "波浪注意報"
           ],
-          "area_count": 37,
+          "area_count": 26,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -235,17 +232,15 @@
       }
     },
     "東京都": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "波浪注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "波浪注意報"
-          ],
-          "area_count": 9,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -276,18 +271,14 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "大雨注意報・雷注意報・強風注意報・波浪注意報・濃霧注意報",
+      "detail": "大雨注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "大雨注意報",
-            "雷注意報",
-            "強風注意報",
-            "波浪注意報",
-            "濃霧注意報"
+            "大雨注意報"
           ],
-          "area_count": 44,
+          "area_count": 7,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -297,18 +288,15 @@
       }
     },
     "富山県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "雷注意報・波浪注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "雷注意報",
-            "波浪注意報"
-          ],
-          "area_count": 24,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -318,19 +306,15 @@
       }
     },
     "石川県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "雷注意報・強風注意報・波浪注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "雷注意報",
-            "強風注意報",
-            "波浪注意報"
-          ],
-          "area_count": 26,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -343,15 +327,14 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "雷注意報・波浪注意報",
+      "detail": "波浪注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "雷注意報",
             "波浪注意報"
           ],
-          "area_count": 25,
+          "area_count": 18,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -371,7 +354,7 @@
           "items": [
             "濃霧注意報"
           ],
-          "area_count": 35,
+          "area_count": 12,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -381,26 +364,6 @@
       }
     },
     "長野県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "濃霧注意報",
-      "hazards": {
-        "気象": {
-          "level": 1,
-          "items": [
-            "濃霧注意報"
-          ],
-          "area_count": 96,
-          "source": "JMA R06 XML"
-        },
-        "避難情報": {
-          "level": null,
-          "detail": "自動取得未接続"
-        }
-      }
-    },
-    "岐阜県": {
       "level": 0,
       "label": "発表なし",
       "dominant": "平常",
@@ -418,7 +381,7 @@
         }
       }
     },
-    "静岡県": {
+    "岐阜県": {
       "level": 1,
       "label": "注意",
       "dominant": "気象",
@@ -429,7 +392,25 @@
           "items": [
             "濃霧注意報"
           ],
-          "area_count": 16,
+          "area_count": 11,
+          "source": "JMA R06 XML"
+        },
+        "避難情報": {
+          "level": null,
+          "detail": "自動取得未接続"
+        }
+      }
+    },
+    "静岡県": {
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
+      "hazards": {
+        "気象": {
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -496,16 +477,14 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "強風注意報・波浪注意報・濃霧注意報",
+      "detail": "波浪注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "強風注意報",
-            "波浪注意報",
-            "濃霧注意報"
+            "波浪注意報"
           ],
-          "area_count": 19,
+          "area_count": 11,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -536,16 +515,14 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "強風注意報・波浪注意報・濃霧注意報",
+      "detail": "波浪注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "強風注意報",
-            "波浪注意報",
-            "濃霧注意報"
+            "波浪注意報"
           ],
-          "area_count": 40,
+          "area_count": 9,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -649,15 +626,17 @@
       }
     },
     "広島県": {
-      "level": 0,
-      "label": "発表なし",
-      "dominant": "平常",
-      "detail": "",
+      "level": 1,
+      "label": "注意",
+      "dominant": "気象",
+      "detail": "濃霧注意報",
       "hazards": {
         "気象": {
-          "level": 0,
-          "items": [],
-          "area_count": 0,
+          "level": 1,
+          "items": [
+            "濃霧注意報"
+          ],
+          "area_count": 12,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -821,7 +800,7 @@
           "items": [
             "濃霧注意報"
           ],
-          "area_count": 53,
+          "area_count": 26,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -831,17 +810,15 @@
       }
     },
     "大分県": {
-      "level": 1,
-      "label": "注意",
-      "dominant": "気象",
-      "detail": "強風注意報",
+      "level": 0,
+      "label": "発表なし",
+      "dominant": "平常",
+      "detail": "",
       "hazards": {
         "気象": {
-          "level": 1,
-          "items": [
-            "強風注意報"
-          ],
-          "area_count": 5,
+          "level": 0,
+          "items": [],
+          "area_count": 0,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -890,15 +867,15 @@
       "level": 1,
       "label": "注意",
       "dominant": "気象",
-      "detail": "波浪注意報・雷注意報",
+      "detail": "雷注意報・波浪注意報",
       "hazards": {
         "気象": {
           "level": 1,
           "items": [
-            "波浪注意報",
-            "雷注意報"
+            "雷注意報",
+            "波浪注意報"
           ],
-          "area_count": 55,
+          "area_count": 59,
           "source": "JMA R06 XML"
         },
         "避難情報": {
@@ -910,44 +887,44 @@
   },
   "regions": {
     "県北": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     },
     "県中": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     },
     "県南": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     },
     "会津": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     },
     "南会津": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     },
     "相双": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     },
     "いわき": {
-      "level": null,
-      "label": "取得不能",
+      "level": 0,
+      "label": "発表なし",
       "items": [],
       "affected": []
     }
@@ -1249,7 +1226,12 @@
       "level": 0
     }
   },
-  "fukushima_source_products": null,
+  "fukushima_source_products": [
+    {
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "updated": "2026-12-12T16:06:28Z"
+    }
+  ],
   "sources": [
     "JMA R06 current warning XML (nationwide)",
     "JMA disaster XML feeds"
@@ -1257,807 +1239,326 @@
   "r06_source_products": [
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T02:34:35Z",
+      "updated": "2026-12-12T18:21:39Z",
       "prefectures": [
-        "石川県"
+        "北海道"
       ]
     },
     {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T02:33:50Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-12T02:33:42Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:58:06Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:58:05Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:58:05Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:58:01Z",
-      "prefectures": [
-        "大分県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:57Z",
-      "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:55Z",
-      "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:54Z",
-      "prefectures": [
-        "鳥取県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:53Z",
-      "prefectures": [
-        "島根県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:51Z",
-      "prefectures": [
-        "東京都"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:48Z",
-      "prefectures": [
-        "千葉県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:46Z",
-      "prefectures": [
-        "茨城県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:44Z",
-      "prefectures": [
-        "福井県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:43Z",
-      "prefectures": [
-        "栃木県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:41Z",
-      "prefectures": [
-        "富山県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:40Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:39Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:37Z",
-      "prefectures": [
-        "福島県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:35Z",
-      "prefectures": [
-        "岩手県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:34Z",
-      "prefectures": [
-        "秋田県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:57:30Z",
+      "title": "気象警報・注意報（Ｒ０６）（大雪）",
+      "updated": "2026-12-12T18:21:28Z",
       "prefectures": [
         "北海道"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:39:40Z",
-      "prefectures": [
-        "鳥取県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-12T01:39:31Z",
-      "prefectures": [
-        "鳥取県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:31:09Z",
-      "prefectures": [
-        "長野県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-12T01:31:08Z",
-      "prefectures": [
-        "長野県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-12T01:17:19Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:17:19Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:13:39Z",
-      "prefectures": [
-        "福井県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-12T01:13:32Z",
-      "prefectures": [
-        "福井県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:11:44Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-12T01:11:30Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:07:43Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-12T01:07:33Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:07:11Z",
-      "prefectures": [
-        "千葉県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-12T01:07:05Z",
-      "prefectures": [
-        "千葉県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:06:39Z",
-      "prefectures": [
-        "茨城県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-12T01:06:28Z",
-      "prefectures": [
-        "茨城県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:06:23Z",
-      "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-12T01:06:09Z",
-      "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T01:03:38Z",
-      "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-12T01:03:33Z",
-      "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T00:53:26Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-12T00:53:21Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-12T00:19:16Z",
-      "prefectures": [
-        "大分県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-12T00:19:11Z",
-      "prefectures": [
-        "大分県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T22:44:31Z",
+      "updated": "2026-12-12T17:18:14Z",
       "prefectures": [
         "熊本県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T22:44:30Z",
+      "updated": "2026-12-12T17:18:12Z",
       "prefectures": [
         "熊本県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T22:37:01Z",
+      "updated": "2026-12-12T16:21:07Z",
       "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T22:33:22Z",
-      "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-11T22:33:18Z",
-      "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T22:31:26Z",
-      "prefectures": [
-        "熊本県"
+        "北海道"
       ]
     },
     {
       "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T22:31:25Z",
+      "updated": "2026-12-12T16:20:31Z",
       "prefectures": [
-        "熊本県"
+        "北海道"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T22:25:06Z",
+      "updated": "2026-12-12T16:13:07Z",
       "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T22:22:12Z",
-      "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-11T22:22:05Z",
-      "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T21:52:15Z",
-      "prefectures": [
-        "兵庫県"
+        "山形県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T21:52:01Z",
-      "prefectures": [
-        "兵庫県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T21:41:18Z",
-      "prefectures": [
-        "東京都"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-11T21:41:13Z",
-      "prefectures": [
-        "東京都"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T21:20:13Z",
-      "prefectures": [
-        "富山県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-11T21:20:00Z",
-      "prefectures": [
-        "富山県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T21:17:48Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T21:17:37Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-11T21:17:37Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T21:04:14Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-11T21:04:11Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-11T21:04:11Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:21Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:20Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:19Z",
-      "prefectures": [
-        "沖縄県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:10Z",
-      "prefectures": [
-        "京都府"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:09Z",
-      "prefectures": [
-        "島根県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:06Z",
-      "prefectures": [
-        "静岡県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:04Z",
-      "prefectures": [
-        "千葉県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:03Z",
-      "prefectures": [
-        "山梨県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:58:00Z",
-      "prefectures": [
-        "茨城県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:58Z",
-      "prefectures": [
-        "栃木県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:56Z",
-      "prefectures": [
-        "長野県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:55Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:53Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:51Z",
-      "prefectures": [
-        "福島県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:49Z",
-      "prefectures": [
-        "宮城県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:47Z",
+      "updated": "2026-12-12T16:13:06Z",
       "prefectures": [
         "山形県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:46Z",
+      "updated": "2026-12-12T16:07:01Z",
       "prefectures": [
-        "岩手県"
+        "福島県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:45Z",
+      "updated": "2026-12-12T16:06:44Z",
       "prefectures": [
-        "秋田県"
+        "福島県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "updated": "2026-12-12T16:06:28Z",
+      "prefectures": [
+        "福島県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:43Z",
+      "updated": "2026-12-12T15:56:19Z",
       "prefectures": [
-        "青森県"
+        "北海道"
       ]
     },
     {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:41Z",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "updated": "2026-12-12T15:56:16Z",
+      "prefectures": [
+        "北海道"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｒ０６）（大雪）",
+      "updated": "2026-12-12T15:56:16Z",
       "prefectures": [
         "北海道"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:57:39Z",
+      "updated": "2026-12-12T14:56:06Z",
       "prefectures": [
-        "北海道"
+        "栃木県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "updated": "2026-12-12T14:55:55Z",
+      "prefectures": [
+        "栃木県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:31:08Z",
+      "updated": "2026-12-12T13:57:39Z",
+      "prefectures": [
+        "沖縄県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:38Z",
+      "prefectures": [
+        "沖縄県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:37Z",
+      "prefectures": [
+        "沖縄県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:36Z",
+      "prefectures": [
+        "沖縄県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:30Z",
+      "prefectures": [
+        "兵庫県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:28Z",
+      "prefectures": [
+        "京都府"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:27Z",
+      "prefectures": [
+        "鳥取県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:26Z",
       "prefectures": [
         "島根県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:31:07Z",
+      "updated": "2026-12-12T13:57:23Z",
       "prefectures": [
-        "富山県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-11T19:31:06Z",
-      "prefectures": [
-        "島根県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T19:30:37Z",
-      "prefectures": [
-        "富山県"
+        "千葉県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:28:07Z",
+      "updated": "2026-12-12T13:57:22Z",
       "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T19:28:00Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-11T19:28:00Z",
-      "prefectures": [
-        "新潟県"
+        "山梨県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:18:56Z",
+      "updated": "2026-12-12T13:57:20Z",
       "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T19:18:41Z",
-      "prefectures": [
-        "石川県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-11T19:18:41Z",
-      "prefectures": [
-        "石川県"
+        "茨城県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:17:21Z",
-      "prefectures": [
-        "福井県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T19:17:07Z",
+      "updated": "2026-12-12T13:57:19Z",
       "prefectures": [
         "福井県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:14:20Z",
+      "updated": "2026-12-12T13:57:16Z",
       "prefectures": [
-        "岩手県"
+        "新潟県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T19:02:48Z",
+      "updated": "2026-12-12T13:57:14Z",
       "prefectures": [
         "宮城県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T18:47:43Z",
+      "updated": "2026-12-12T13:57:11Z",
+      "prefectures": [
+        "北海道"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:57:09Z",
+      "prefectures": [
+        "北海道"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:51:08Z",
       "prefectures": [
         "沖縄県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T13:09:12Z",
+      "prefectures": [
+        "千葉県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｒ０６）（波浪）",
-      "updated": "2026-12-11T18:47:37Z",
+      "updated": "2026-12-12T13:09:02Z",
       "prefectures": [
-        "沖縄県"
+        "千葉県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T18:24:38Z",
+      "updated": "2026-12-12T13:08:56Z",
       "prefectures": [
-        "沖縄県"
+        "茨城県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｒ０６）（波浪）",
+      "updated": "2026-12-12T13:08:51Z",
+      "prefectures": [
+        "茨城県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T17:41:13Z",
+      "updated": "2026-12-12T13:02:10Z",
       "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｒ０６）（暴風）",
-      "updated": "2026-12-11T17:41:09Z",
-      "prefectures": [
-        "新潟県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T17:35:30Z",
-      "prefectures": [
-        "静岡県"
-      ]
-    },
-    {
-      "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T17:34:15Z",
-      "prefectures": [
-        "静岡県"
+        "山梨県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T17:34:10Z",
+      "updated": "2026-12-12T13:02:06Z",
       "prefectures": [
-        "静岡県"
+        "山梨県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｈ２７）",
-      "updated": "2026-12-11T17:27:35Z",
+      "updated": "2026-12-12T11:02:47Z",
       "prefectures": [
-        "北海道"
+        "広島県"
       ]
     },
     {
       "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
-      "updated": "2026-12-11T17:27:26Z",
+      "updated": "2026-12-12T11:02:38Z",
       "prefectures": [
-        "北海道"
+        "広島県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T10:28:47Z",
+      "prefectures": [
+        "宮城県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T10:26:20Z",
+      "prefectures": [
+        "宮城県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "updated": "2026-12-12T10:26:09Z",
+      "prefectures": [
+        "宮城県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｈ２７）",
+      "updated": "2026-12-12T09:24:42Z",
+      "prefectures": [
+        "岐阜県"
+      ]
+    },
+    {
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "updated": "2026-12-12T09:24:40Z",
+      "prefectures": [
+        "岐阜県"
       ]
     }
   ],
-  "note": "Fukushima 59 municipalities and 7 regions are derived from current JMA 2026 R06 XML warning products; acquisition failure is never shown as safe.",
-  "fukushima_source": {
-    "status": "error",
-    "error": "福島県の最新VPWS50集約通報を確認できません: "
-  },
-  "fukushima_updated": "2026-12-12T13:25:59.855464+09:00"
+  "note": "Fukushima 59 municipalities and 7 regions are derived from current JMA 2026 R06 XML warning products; acquisition failure is never shown as safe."
 }
